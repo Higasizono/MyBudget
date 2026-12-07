@@ -40,6 +40,14 @@ HTML・CSS・JavaScript だけで作るプロトタイプ（`prototype/index.htm
 open prototype/index.html
 ```
 
+## ドキュメント
+
+| ドキュメント | 説明 |
+|-------------|------|
+| [要件定義書](docs/requirements.md) | プロジェクト概要・非機能要件・スコープ外 |
+| [機能一覧](docs/features.md) | 機能ID（C-xx / T-xx / G-xx / S-xx / M-xx / D-xx）と概要の一覧 |
+| [画面要件](docs/screen-requirements.md) | 画面一覧・表示要件・インタラクション仕様・入力チェック |
+
 ## 開発フロー
 
 Issue 駆動で開発する（`type/issue番号-説明` 形式のブランチ名、PR 経由でマージ、main への直接 push は禁止）。詳細は [CLAUDE.md](CLAUDE.md) を参照。
